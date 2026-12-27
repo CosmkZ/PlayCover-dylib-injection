@@ -2,6 +2,14 @@
 
 This repository is a modified copy of [PlayCover/PlayCover](https://github.com/PlayCover/PlayCover) (`master` snapshot dated 2026-10-07, version 4.0.0 / build 1633). It keeps the upstream `Custom Plugins` backend and adds a direct, multi-select UI for injecting arbitrary `.dylib` files into a selected target app.
 
+## Download
+
+Prebuilt macOS arm64 app: [Releases — v4.0.0-dylib-injection](https://github.com/CosmkZ/PlayCover-dylib-injection/releases/tag/v4.0.0-dylib-injection) (`PlayCover-custom-macOS-arm64.zip`).
+
+- `PlayCover-custom-macOS-arm64.zip` SHA-256: `a2514da11037a3c41565a232711ca131d20e8eb504cc1937a896929315140381`
+- `PlayCover.app/Contents/MacOS/PlayCover` SHA-256: `f5b5d825efa6d059cdbe3a88c95d7d0e93700882b8f8e3c6b5e2f5bb3528e2de`
+- Signed ad-hoc (`flags=0x2(adhoc)`), no Hardened Runtime, not notarized. Quit any running PlayCover (same bundle ID `io.playcover.PlayCover`), replace `/Applications/PlayCover.app` with the unzipped app, and if Gatekeeper blocks the first launch run `xattr -dr com.apple.quarantine /Applications/PlayCover.app`.
+
 ## What was added
 
 - New context-menu item on each app: **Inject/Remove Libraries** (Chinese: **注入/移除动态库**).
